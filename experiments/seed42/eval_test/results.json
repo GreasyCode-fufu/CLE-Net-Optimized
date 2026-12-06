@@ -1,0 +1,105 @@
+{
+  "model": "cle_bicubic_bias",
+  "weights": "/data/cle/auto/prueNetwork/CLE-Net-Repro-copy/runs/continuous_bias/cle_bicubic_bias_seed42/cle_bicubic_bias/model_best.pth",
+  "test_dir": "/home/login/data/cle/auto/Network/CLE-Net/datasets/cle_ac_v1/test",
+  "img_size": 224,
+  "norm_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "norm_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "norm_source": "run_meta.json(imagenet)",
+  "n_total": 576,
+  "class_names": [
+    "Benign_lesions",
+    "Malignant_lesions",
+    "body_of_stomach_normal"
+  ],
+  "macro_f1": 0.9705537018284732,
+  "accuracy": 0.9704861111111112,
+  "auc_roc_macro": 0.9966333280811882,
+  "weighted_f1": 0.9705014708859543,
+  "balanced_accuracy": 0.9704739704739705,
+  "macro_sensitivity": 0.9704739704739705,
+  "macro_specificity": 0.985149456521739,
+  "kappa": 0.9556232325429628,
+  "mcc": 0.9556275662269622,
+  "complexity": {
+    "macs": "19.41G",
+    "flops": "38.81G",
+    "params": "31.28M",
+    "params_raw": 31283523,
+    "macs_raw": 19405489152
+  },
+  "efficiency": {
+    "pure_infer_time": 6.370616912841797,
+    "pure_fps": 90.41510545688402,
+    "pure_ms_per_img": 11.060098807017008,
+    "e2e_time": 8.922816276550293,
+    "e2e_fps": 64.55360977382928,
+    "total_samples": 576
+  },
+  "per_class": {
+    "Benign_lesions": {
+      "precision": 0.9617224880382775,
+      "recall": 0.9663461538461539,
+      "sensitivity": 0.9663461538461539,
+      "specificity": 0.9782608695652174,
+      "f1": 0.9640287769784172,
+      "npv": 0.9809264305177112,
+      "tp": 201,
+      "fp": 8,
+      "tn": 360,
+      "fn": 7,
+      "support": 208
+    },
+    "Malignant_lesions": {
+      "precision": 0.9659090909090909,
+      "recall": 0.9659090909090909,
+      "sensitivity": 0.9659090909090909,
+      "specificity": 0.985,
+      "f1": 0.9659090909090909,
+      "npv": 0.985,
+      "tp": 170,
+      "fp": 6,
+      "tn": 394,
+      "fn": 6,
+      "support": 176
+    },
+    "body_of_stomach_normal": {
+      "precision": 0.9842931937172775,
+      "recall": 0.9791666666666666,
+      "sensitivity": 0.9791666666666666,
+      "specificity": 0.9921875,
+      "f1": 0.9817232375979111,
+      "npv": 0.9896103896103896,
+      "tp": 188,
+      "fp": 3,
+      "tn": 381,
+      "fn": 4,
+      "support": 192
+    }
+  },
+  "confusion_matrix": [
+    [
+      201,
+      6,
+      1
+    ],
+    [
+      4,
+      170,
+      2
+    ],
+    [
+      4,
+      0,
+      188
+    ]
+  ]
+}

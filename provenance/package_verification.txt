@@ -1,0 +1,7 @@
+42 val all metrics and prediction rows match
+42 test all metrics and prediction rows match
+43 val all metrics and prediction rows match
+43 test all metrics and prediction rows match
+44 val all metrics and prediction rows match
+44 test all metrics and prediction rows match
+SHA-256 verified for 3080 images, 3 weights, and 3 calibration inputs

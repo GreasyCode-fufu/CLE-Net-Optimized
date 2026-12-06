@@ -1,0 +1,7 @@
+/data/
+/checkpoints/*/*.pth
+/runs/
+__pycache__/
+*.pyc
+/experiments/**/predictions.csv
+/experiments/**/bias_fit_val_predictions.csv

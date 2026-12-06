@@ -1,0 +1,34 @@
+{
+  "reference": "cle_pfesa_contrast_scharr",
+  "candidate": "cle_bicubic_bias",
+  "split": "test",
+  "macro_f1_accuracy_delta_pp": [
+    0.6283676978068087,
+    0.63657407407407
+  ],
+  "image_bootstrap_95ci_pp": [
+    [
+      0.1446416963660882,
+      1.1462014935406055
+    ],
+    [
+      0.17361111111110494,
+      1.157407407407407
+    ]
+  ],
+  "corrected_counts": [
+    4,
+    7,
+    3
+  ],
+  "regressed_counts": [
+    0,
+    1,
+    2
+  ],
+  "delta_class_correct": [
+    6,
+    0,
+    5
+  ]
+}

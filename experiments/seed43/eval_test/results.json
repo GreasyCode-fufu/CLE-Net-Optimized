@@ -1,0 +1,105 @@
+{
+  "model": "cle_bicubic_bias",
+  "weights": "/data/cle/auto/prueNetwork/CLE-Net-Repro-copy/runs/continuous_bias/cle_bicubic_bias_seed43/cle_bicubic_bias/model_best.pth",
+  "test_dir": "/home/login/data/cle/auto/Network/CLE-Net/datasets/cle_ac_v1/test",
+  "img_size": 224,
+  "norm_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "norm_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "norm_source": "run_meta.json(imagenet)",
+  "n_total": 576,
+  "class_names": [
+    "Benign_lesions",
+    "Malignant_lesions",
+    "body_of_stomach_normal"
+  ],
+  "macro_f1": 0.9705521452612778,
+  "accuracy": 0.9704861111111112,
+  "auc_roc_macro": 0.9973083236428174,
+  "weighted_f1": 0.9705067468447746,
+  "balanced_accuracy": 0.9706075174825175,
+  "macro_sensitivity": 0.9706075174825175,
+  "macro_specificity": 0.9851841787439614,
+  "kappa": 0.9556296672225042,
+  "mcc": 0.9556339996789808,
+  "complexity": {
+    "macs": "19.41G",
+    "flops": "38.81G",
+    "params": "31.28M",
+    "params_raw": 31283523,
+    "macs_raw": 19405489152
+  },
+  "efficiency": {
+    "pure_infer_time": 5.312525749206543,
+    "pure_fps": 108.4230038952807,
+    "pure_ms_per_img": 9.22313498126136,
+    "e2e_time": 7.949239730834961,
+    "e2e_fps": 72.45975961269681,
+    "total_samples": 576
+  },
+  "per_class": {
+    "Benign_lesions": {
+      "precision": 0.9615384615384616,
+      "recall": 0.9615384615384616,
+      "sensitivity": 0.9615384615384616,
+      "specificity": 0.9782608695652174,
+      "f1": 0.9615384615384616,
+      "npv": 0.9782608695652174,
+      "tp": 200,
+      "fp": 8,
+      "tn": 360,
+      "fn": 8,
+      "support": 208
+    },
+    "Malignant_lesions": {
+      "precision": 0.96045197740113,
+      "recall": 0.9659090909090909,
+      "sensitivity": 0.9659090909090909,
+      "specificity": 0.9825,
+      "f1": 0.9631728045325778,
+      "npv": 0.9849624060150376,
+      "tp": 170,
+      "fp": 7,
+      "tn": 393,
+      "fn": 6,
+      "support": 176
+    },
+    "body_of_stomach_normal": {
+      "precision": 0.9895287958115183,
+      "recall": 0.984375,
+      "sensitivity": 0.984375,
+      "specificity": 0.9947916666666666,
+      "f1": 0.9869451697127937,
+      "npv": 0.9922077922077922,
+      "tp": 189,
+      "fp": 2,
+      "tn": 382,
+      "fn": 3,
+      "support": 192
+    }
+  },
+  "confusion_matrix": [
+    [
+      200,
+      7,
+      1
+    ],
+    [
+      5,
+      170,
+      1
+    ],
+    [
+      3,
+      0,
+      189
+    ]
+  ]
+}
