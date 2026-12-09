@@ -1,7 +1,5 @@
 # CLE-Net-Optimized
 
-**最新续轮结果**　种子 42、43、44 的平均 Macro-F1 为 **97.6827%**。轻量版平均每图 3.160 次前向。[发布说明与复验入口](renewed/README.md) · [详细方法](renewed/METHOD.md) · [实验结果](renewed/results/rollup.json)
-
 独立整理的最优 CLE-Net 配置 `cle_bicubic_bias`。目录内有最终模型、三个种子的权重、CLE_ac_v1 原划分以及实验结果。原始参考项目为 `/home/login/data/cle/auto/prueNetwork/CLE-Net-Repro`。对比原项目的具体改动见 [INNOVATIONS.md](INNOVATIONS.md)。
 
 | 路径 | 内容 |
